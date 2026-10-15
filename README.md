@@ -1,6 +1,8 @@
-# Skills
+# skillsDM
 
-Public AI agent skills by [DannyMac180](https://github.com/DannyMac180).
+A Claude Code marketplace. Each skill is its own plugin, and each plugin starts off. You choose which skills to install, then turn each one on or off.
+
+The skills were written by [DannyMac180](https://github.com/DannyMac180). This catalog is [metzgerwebsites/skillsDM](https://github.com/metzgerwebsites/skillsDM).
 
 ## Go deeper
 
@@ -14,21 +16,61 @@ I write [**Attention Heads**](https://attentionheads.substack.com/?utm_source=gi
 - [`be-ambitious`](./be-ambitious/) - Ask for a deeper version of a task, not a bigger one: what a top professional would add, the rawest source material, the specific methods and tools, and an external check that the result is right. Then it rewrites your prompt to ask for exactly that.
 - [`explain-this`](./explain-this/) - Explain any digital artifact (papers, articles, code) shaped by a persistent learner profile, with comprehension quizzes and spaced-repetition review. On first use it interviews you (~10 min) and creates `~/.explain-this/`.
 
-## Install
+## Install, enable, and disable
 
-**Claude Code plugin marketplace (ModSmith).** Run `/plugin marketplace add DannyMac180/skills`, then `/plugin install modsmith-all@modsmith` for the skill plus all six ready-made mods, or `/plugin install modsmith@modsmith` for the skill alone and `/plugin install quiz-after@modsmith` (or any other ModSmith mod) one by one.
+Add this marketplace once:
+
+```text
+/plugin marketplace add metzgerwebsites/skillsDM
+```
+
+Install only the skills you want. The same command works in Claude Code 2.1.275 or later:
+
+```text
+/plugin install be-ambitious --marketplace metzgerwebsites/skillsDM
+/plugin install codex-dynamic-workflows --marketplace metzgerwebsites/skillsDM
+/plugin install codex-relay --marketplace metzgerwebsites/skillsDM
+/plugin install explain-this --marketplace metzgerwebsites/skillsDM
+/plugin install modsmith --marketplace metzgerwebsites/skillsDM
+/plugin install quiz-after --marketplace metzgerwebsites/skillsDM
+/plugin install next-steps-supervisor --marketplace metzgerwebsites/skillsDM
+/plugin install assumption-ledger --marketplace metzgerwebsites/skillsDM
+/plugin install mode-registry --marketplace metzgerwebsites/skillsDM
+/plugin install effort-modes --marketplace metzgerwebsites/skillsDM
+/plugin install artifact-dashboard --marketplace metzgerwebsites/skillsDM
+```
+
+`modsmith-all` installs ModSmith and all six mods together:
+
+```text
+/plugin install modsmith-all --marketplace metzgerwebsites/skillsDM
+```
+
+Turn one installed skill off, or back on, without removing the others. In Claude Code, open `/plugin` and use the switch next to that skill. From the shell, use the plugin id `name@skillsdm`:
+
+```text
+/plugin disable be-ambitious@skillsdm
+/plugin enable be-ambitious@skillsdm
+```
+
+```bash
+claude plugin disable be-ambitious@skillsdm
+claude plugin enable be-ambitious@skillsdm
+```
+
+Replace `be-ambitious` with any plugin name from the list above.
 
 **Any agent.** If your AI agent supports skills, you can point it at the GitHub URL for a skill and ask it to install that skill:
 
 ```text
-Install the AI agent skill at https://github.com/DannyMac180/skills/tree/main/codex-dynamic-workflows
+Install the AI agent skill at https://github.com/metzgerwebsites/skillsDM/tree/main/codex-dynamic-workflows
 ```
 
 You can also clone this repo and copy a skill folder into your agent's skills directory. Adjust the destination path for your agent; this example uses Codex's user-scope skills folder (`~/.agents/skills`):
 
 ```bash
-git clone https://github.com/DannyMac180/skills.git
-cd skills
+git clone https://github.com/metzgerwebsites/skillsDM.git
+cd skillsDM
 mkdir -p "$HOME/.agents/skills"
 cp -R codex-dynamic-workflows "$HOME/.agents/skills/"
 ```

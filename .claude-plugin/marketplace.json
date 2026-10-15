@@ -1,12 +1,12 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "modsmith",
+  "name": "skillsdm",
   "owner": {
-    "name": "Dan McAteer",
-    "url": "https://github.com/DannyMac180"
+    "name": "Kyle Metzger",
+    "url": "https://github.com/metzgerwebsites"
   },
   "metadata": {
-    "description": "ModSmith: a Claude Code skill for building, pricing and vetting mods, plus ready-made mods you can install one by one."
+    "description": "Each skill is its own plugin. Install the ones you want, then enable or disable each one."
   },
   "plugins": [
     {
@@ -29,7 +29,8 @@
         "prompt-cache",
         "skills"
       ],
-      "category": "development"
+      "category": "development",
+      "defaultEnabled": false
     },
     {
       "name": "modsmith-all",
@@ -50,43 +51,121 @@
         "effort-modes",
         "artifact-dashboard"
       ],
-      "category": "development"
+      "category": "development",
+      "defaultEnabled": false
     },
     {
       "name": "quiz-after",
       "source": "./modsmith/templates/quiz-after",
       "description": "After Claude finishes a task that changed something, shows 2-3 questions about what was built above the prompt. One cached fork on those turns only; /quiz turns it off.",
-      "category": "learning"
+      "category": "learning",
+      "defaultEnabled": false
     },
     {
       "name": "next-steps-supervisor",
       "source": "./modsmith/templates/next-steps-supervisor",
       "description": "After a turn that did real work, a cached side check asks whether the goal was met, where corners were cut and what needs your approval, with next steps as buttons. /supervisor turns it off.",
-      "category": "productivity"
+      "category": "productivity",
+      "defaultEnabled": false
     },
     {
       "name": "assumption-ledger",
       "source": "./modsmith/templates/assumption-ledger",
       "description": "Gives Claude a register_assumption tool and shows the turn's assumptions, decisions and considered-but-not-done items above the prompt. No model calls of its own.",
-      "category": "productivity"
+      "category": "productivity",
+      "defaultEnabled": false
     },
     {
       "name": "mode-registry",
       "source": "./modsmith/templates/mode-registry",
       "description": "One /mode switch any mod can add a mode to; the active mode shows in the prompt footer. No model calls.",
-      "category": "productivity"
+      "category": "productivity",
+      "defaultEnabled": false
     },
     {
       "name": "effort-modes",
       "source": "./modsmith/templates/effort-modes",
       "description": "Three modes on the /mode switch: ui (low effort), api (medium), review (max). Needs mode-registry. Each switch rebuilds the prompt cache once.",
-      "category": "productivity"
+      "category": "productivity",
+      "defaultEnabled": false
     },
     {
       "name": "artifact-dashboard",
       "source": "./modsmith/templates/artifact-dashboard",
       "description": "A one-line summary of a shared Kanban artifact above the prompt, so several Claude sessions work from the same board. No model tokens.",
-      "category": "productivity"
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "be-ambitious",
+      "source": "./be-ambitious",
+      "description": "Rewrite a task into the deeper version a top professional would ask for.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/be-ambitious",
+      "keywords": [
+        "prompts",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "codex-dynamic-workflows",
+      "source": "./codex-dynamic-workflows",
+      "description": "Plan and run a supervised multi-agent workflow with approval gates and checks.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/codex-dynamic-workflows",
+      "keywords": [
+        "workflows",
+        "codex",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
+      "name": "codex-relay",
+      "source": "./codex-relay",
+      "description": "Open one new Codex task from this task and get one completion message back.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/codex-relay",
+      "keywords": [
+        "codex",
+        "handoff",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
+      "name": "explain-this",
+      "source": "./explain-this",
+      "description": "Explain a paper, article, or code, then quiz you and schedule later review.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/explain-this",
+      "keywords": [
+        "learning",
+        "quiz",
+        "skills"
+      ],
+      "category": "learning",
+      "defaultEnabled": false
     }
   ]
 }

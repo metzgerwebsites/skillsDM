@@ -1,0 +1,10 @@
+{
+  "name": "codex-relay",
+  "version": "0.1.0",
+  "description": "Open one new Codex task from this task and get one completion message back.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

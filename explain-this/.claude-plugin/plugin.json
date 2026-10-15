@@ -1,0 +1,10 @@
+{
+  "name": "explain-this",
+  "version": "0.1.0",
+  "description": "Explain a paper, article, or code, then quiz you and schedule later review.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

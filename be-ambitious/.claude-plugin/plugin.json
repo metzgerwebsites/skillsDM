@@ -1,0 +1,10 @@
+{
+  "name": "be-ambitious",
+  "version": "0.1.0",
+  "description": "Rewrite a task into the deeper version a top professional would ask for.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

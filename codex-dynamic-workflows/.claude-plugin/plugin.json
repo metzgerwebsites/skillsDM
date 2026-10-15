@@ -1,0 +1,10 @@
+{
+  "name": "codex-dynamic-workflows",
+  "version": "0.1.0",
+  "description": "Plan and run a supervised multi-agent workflow with approval gates and checks.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}
