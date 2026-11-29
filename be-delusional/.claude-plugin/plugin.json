@@ -1,0 +1,10 @@
+{
+  "name": "be-delusional",
+  "version": "0.1.0",
+  "description": "Push a task's target up by an order of magnitude, with a hard invariant and a proof bar, then rewrite the prompt.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

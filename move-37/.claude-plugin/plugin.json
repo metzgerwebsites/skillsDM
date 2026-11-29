@@ -1,0 +1,10 @@
+{
+  "name": "move-37",
+  "version": "0.1.0",
+  "description": "Reframe a problem and offer three distinct approaches, including a non-obvious one, before writing code.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

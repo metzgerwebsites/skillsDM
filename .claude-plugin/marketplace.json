@@ -114,6 +114,60 @@
       "defaultEnabled": false
     },
     {
+      "name": "be-delusional",
+      "source": "./be-delusional",
+      "description": "Push a task's target up by an order of magnitude, with a hard invariant and a proof bar, then rewrite the prompt.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/be-delusional",
+      "keywords": [
+        "prompts",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "move-37",
+      "source": "./move-37",
+      "description": "Reframe a problem and offer three distinct approaches, including a non-obvious one, before writing code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/move-37",
+      "keywords": [
+        "problem-solving",
+        "prompts",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "fable-5-2-prompt-audit",
+      "source": "./fable-5-2-prompt-audit",
+      "description": "Audit a project's prompts for lines to reconsider on Claude Fable 5.2; edits nothing without approval.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/fable-5-2-prompt-audit",
+      "keywords": [
+        "prompts",
+        "audit",
+        "fable",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
       "name": "codex-dynamic-workflows",
       "source": "./codex-dynamic-workflows",
       "description": "Plan and run a supervised multi-agent workflow with approval gates and checks.",
