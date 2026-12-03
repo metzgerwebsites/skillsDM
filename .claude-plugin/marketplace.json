@@ -97,6 +97,24 @@
       "defaultEnabled": false
     },
     {
+      "name": "be-superintelligent",
+      "source": "./be-superintelligent",
+      "description": "Break dual conservatism with ÷30 constraint triage, a 4-layer anti-slop verification harness, kill criteria, and an IMPOSSIBLE.md log.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/be-superintelligent",
+      "keywords": [
+        "prompts",
+        "planning",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
       "name": "be-ambitious",
       "source": "./be-ambitious",
       "description": "Rewrite a task into the deeper version a top professional would ask for.",
@@ -133,8 +151,8 @@
     {
       "name": "move-37",
       "source": "./move-37",
-      "description": "Reframe a problem and offer three distinct approaches, including a non-obvious one, before writing code.",
-      "version": "0.1.0",
+      "description": "Reframe a problem, ban high-prior clichés, search 5 orthogonal axes, and propose three distinct moves before writing code.",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
