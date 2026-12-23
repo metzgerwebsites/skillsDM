@@ -4,12 +4,8 @@
 
 For new skills, use the lowercase, hyphenated skill folder name as the `name` in `SKILL.md` and as `interface.display_name` in `agents/openai.yaml` when present. For example, use `discover-your-genius` without a leading slash. Article and README titles can still use title case.
 
-## Auto-installing skills to connected harnesses
+## Installing skills from this fork
 
-After creating or editing any skill (single `<skill>/SKILL.md` or bundled `<pack>/skills/<skill>/SKILL.md`), install it to all connected T3 Code harnesses before finishing:
+After changing a skill, raise its version in `<skill>/.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json`; installed plugins only update when the version changes. Then update the plugin from the `skillsdm` marketplace, and update shared copies through Skills Manager.
 
-```bash
-./scripts/install-skills.sh <skill-or-pack-name>
-```
-
-This syncs to Claude (`~/.claude/skills`), Codex (`~/.codex/skills` and `~/.agents/skills`), and Antigravity (`~/.gemini/config/skills`). Git `post-commit` and `post-merge` hooks also run this automatically for changed skills (`./scripts/install-skills.sh --install-hooks` to set up on a fresh clone).
+Do not run `scripts/install-skills.sh` or its `--install-hooks` option. It copies with `rsync --delete` into skill folders that Skills Manager and the marketplace own.
