@@ -1,6 +1,6 @@
 {
   "name": "fable-5-2-prompt-audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Audit a project's prompts for lines to reconsider on Claude Fable 5.2; edits nothing without approval.",
   "author": {
     "name": "Dan McAteer"

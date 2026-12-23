@@ -6,9 +6,22 @@ The skills were written by [DannyMac180](https://github.com/DannyMac180). This c
 
 ## Go deeper
 
-I write [**Attention Heads**](https://www.attentionheads.ai/?utm_source=github&utm_medium=readme&utm_campaign=skills) — deep, evidence-backed writing on AI, cognition, and agentic engineering. The **Agentic Engineering Field Notes** series is where I publish practical advice on the craft of using AI. [Subscribe](https://www.attentionheads.ai/subscribe?utm_source=github&utm_medium=readme&utm_campaign=skills) to get new posts to your inbox.
+> **Part of Attention Heads Agent Skills**  
+> Every skill in this repo is free, open-source, and installable in one click. For field notes, before/after benchmarks, and new skill releases as they ship, read the companion dispatches at **[attentionheads.ai/s/agent-skills](https://www.attentionheads.ai/s/agent-skills?utm_source=github&utm_medium=readme&utm_campaign=skills-repo)** or [subscribe free](https://www.attentionheads.ai/subscribe?utm_source=github&utm_medium=readme&utm_campaign=skills-repo).
 
 ## Available Skills
+
+- [`discover-your-genius`](./discover-your-genius/) - Find a recurring creative strength in work you choose to share or through a short interview. Correct the interpretation, name it together, and try a seven-day experiment. Includes an optional offline interactive portrait.
+
+- [`harness-audit`](./harness-audit/) - Audit any agent harness (loop mechanics, tools, sub-agent orchestration, context management, resource signals, and request settings) for anti-patterns and stale model workarounds across any LLM provider or framework. Reports findings with `file:line`, provenance, and confidence plus a proposed diff and verification plan without editing files.
+
+- [`prompt-audit`](./prompt-audit/) - Audit prompts, tool descriptions, and agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, skills, rules, subagent definitions, and system prompts in code) for dated prompting patterns, stale repo facts, and contradictions across any LLM provider or coding harness. Reports findings and a proposed diff without editing files.
+
+- [`earn-your-tokens`](./earn-your-tokens/) - Audit all unstructured agent-facing text in a repo (`AGENTS.md`, `CLAUDE.md`, skills, rules, specs), replace enforceable rules with executable code, types, lints, and tests, and run a 3×3 blinded ablation eval with a pre-registered prune rule to delete whatever fails to earn its context window.
+
+- [`slop-editor`](./slop-editor/) - Eight user-invoked writing and editing skills based on Felix Rieseberg's *"The slop machine is a great editor"*: `/slop-editor` router, `/slop-think` (thought partner, zero prose), `/slop-outline` (3–4 McPhee structural skeletons + human-only dirty-draft reminder), `/slop-cold-read` (fresh-context first-reader critique), `/slop-cut` (Stephen King's `-10%` trim), `/slop-variations` (5 distinct rewrites of one passage), `/slop-play` (playful literary lenses), and `/slop-short` (fast chat-native editor for tweets and Substack Notes).
+
+- [`worldview-eval`](./worldview-eval/) ([observatory](https://observatory.attentionheads.ai?utm_source=github&utm_medium=readme&utm_campaign=worldview-eval)) - Run reproducible, audit-hardened Attention Heads Model Observatory evaluations (PI-18 Primal World Beliefs, Worldview-42, Epistemic Backbone v0.2, and Behavioral Fuzzer) with immutable JSONL provenance and negative-control verification.
 
 - [`modsmith`](./modsmith/) - ModSmith: ready-made Claude Mods (quiz after the turn, assumption ledger, next-steps supervisor, mode registry, effort modes, shared Kanban dashboard) plus the judgment Claude Code's built-in mod authoring leaves out: per-turn token and prompt-cache review, vetting someone else's mod before installing, and rules for mods that compose.
 - [`codex-dynamic-workflows`](./codex-dynamic-workflows/) - Plan and run supervised AI-agent dynamic workflows with goal mode, subagents or simulated work packets, approval gates, integration, verification, and reusable workflow artifacts.
@@ -39,6 +52,13 @@ Install only the skills you want. The same command works in Claude Code 2.1.275 
 /plugin install codex-dynamic-workflows --marketplace metzgerwebsites/skillsDM
 /plugin install codex-relay --marketplace metzgerwebsites/skillsDM
 /plugin install explain-this --marketplace metzgerwebsites/skillsDM
+/plugin install slop-editor --marketplace metzgerwebsites/skillsDM
+/plugin install discover-your-genius --marketplace metzgerwebsites/skillsDM
+/plugin install go-deeper --marketplace metzgerwebsites/skillsDM
+/plugin install harness-audit --marketplace metzgerwebsites/skillsDM
+/plugin install prompt-audit --marketplace metzgerwebsites/skillsDM
+/plugin install earn-your-tokens --marketplace metzgerwebsites/skillsDM
+/plugin install worldview-eval --marketplace metzgerwebsites/skillsDM
 /plugin install modsmith --marketplace metzgerwebsites/skillsDM
 /plugin install quiz-after --marketplace metzgerwebsites/skillsDM
 /plugin install next-steps-supervisor --marketplace metzgerwebsites/skillsDM

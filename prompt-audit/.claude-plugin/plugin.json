@@ -1,0 +1,10 @@
+{
+  "name": "prompt-audit",
+  "version": "0.1.0",
+  "description": "Audit prompts and agent instruction files for dated patterns, stale facts and contradictions; edits nothing.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

@@ -1,0 +1,10 @@
+{
+  "name": "earn-your-tokens",
+  "version": "0.1.0",
+  "description": "Replace enforceable agent instructions with code and checks, then test which remaining text earns its place.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

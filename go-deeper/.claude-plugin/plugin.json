@@ -1,0 +1,10 @@
+{
+  "name": "go-deeper",
+  "version": "0.1.0",
+  "description": "Explore a project, decision or lived experience by comparing your existing material with what you notice now.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

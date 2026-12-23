@@ -1,0 +1,10 @@
+{
+  "name": "discover-your-genius",
+  "version": "0.1.0",
+  "description": "Find a recurring creative strength in work you share or a short interview, then try a seven-day experiment.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}

@@ -17,7 +17,7 @@
         "./"
       ],
       "description": "The ModSmith skill: ready-made mod patterns, per-turn token and prompt-cache review, vetting someone else's mod before installing, and rules for mods that work together.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -97,10 +97,40 @@
       "defaultEnabled": false
     },
     {
+      "name": "slop-editor",
+      "source": "./slop-editor",
+      "strict": false,
+      "skills": [
+        "./skills/slop-editor",
+        "./skills/slop-think",
+        "./skills/slop-outline",
+        "./skills/slop-cold-read",
+        "./skills/slop-cut",
+        "./skills/slop-variations",
+        "./skills/slop-play",
+        "./skills/slop-short"
+      ],
+      "description": "Eight user-invoked writing and editing skills based on Felix Rieseberg's 'The slop machine is a great editor': router, thought partner, McPhee outlines, cold first-reader critique, Stephen King -10% cut, 5-variation flow riffs, language play, and a fast short-form editor for tweets and Substack Notes.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/DannyMac180/skills/tree/main/slop-editor",
+      "keywords": [
+        "writing",
+        "editing",
+        "copy-editor",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
       "name": "be-superintelligent",
       "source": "./be-superintelligent",
       "description": "Break dual conservatism with ÷30 constraint triage, a 4-layer anti-slop verification harness, kill criteria, and an IMPOSSIBLE.md log.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -118,7 +148,7 @@
       "name": "be-ambitious",
       "source": "./be-ambitious",
       "description": "Rewrite a task into the deeper version a top professional would ask for.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -135,7 +165,7 @@
       "name": "be-delusional",
       "source": "./be-delusional",
       "description": "Push a task's target up by an order of magnitude, with a hard invariant and a proof bar, then rewrite the prompt.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -152,7 +182,7 @@
       "name": "move-37",
       "source": "./move-37",
       "description": "Reframe a problem, ban high-prior clichés, search 5 orthogonal axes, and propose three distinct moves before writing code.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "Dan McAteer"
       },
@@ -170,7 +200,7 @@
       "name": "fable-5-2-prompt-audit",
       "source": "./fable-5-2-prompt-audit",
       "description": "Audit a project's prompts for lines to reconsider on Claude Fable 5.2; edits nothing without approval.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -189,7 +219,7 @@
       "name": "codex-dynamic-workflows",
       "source": "./codex-dynamic-workflows",
       "description": "Plan and run a supervised multi-agent workflow with approval gates and checks.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -207,7 +237,7 @@
       "name": "codex-relay",
       "source": "./codex-relay",
       "description": "Open one new Codex task from this task and get one completion message back.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -225,7 +255,7 @@
       "name": "explain-this",
       "source": "./explain-this",
       "description": "Explain a paper, article, or code, then quiz you and schedule later review.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Dan McAteer"
       },
@@ -237,6 +267,114 @@
         "skills"
       ],
       "category": "learning",
+      "defaultEnabled": false
+    },
+    {
+      "name": "discover-your-genius",
+      "source": "./discover-your-genius",
+      "description": "Find a recurring creative strength in work you share or a short interview, then try a seven-day experiment.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/discover-your-genius",
+      "keywords": [
+        "creativity",
+        "coaching",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "go-deeper",
+      "source": "./go-deeper",
+      "description": "Explore a project, decision or lived experience by comparing your existing material with what you notice now.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/go-deeper",
+      "keywords": [
+        "reflection",
+        "dialogue",
+        "skills"
+      ],
+      "category": "productivity",
+      "defaultEnabled": false
+    },
+    {
+      "name": "harness-audit",
+      "source": "./harness-audit",
+      "description": "Audit an agent harness for anti-patterns and stale model workarounds; proposes a diff, edits nothing.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/harness-audit",
+      "keywords": [
+        "audit",
+        "agents",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
+      "name": "prompt-audit",
+      "source": "./prompt-audit",
+      "description": "Audit prompts and agent instruction files for dated patterns, stale facts and contradictions; edits nothing.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/prompt-audit",
+      "keywords": [
+        "prompts",
+        "audit",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
+      "name": "earn-your-tokens",
+      "source": "./earn-your-tokens",
+      "description": "Replace enforceable agent instructions with code and checks, then test which remaining text earns its place.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/earn-your-tokens",
+      "keywords": [
+        "prompts",
+        "evals",
+        "skills"
+      ],
+      "category": "development",
+      "defaultEnabled": false
+    },
+    {
+      "name": "worldview-eval",
+      "source": "./worldview-eval",
+      "description": "Run a logged, reproducible Attention Heads Observatory evaluation against a frontier model.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dan McAteer"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/metzgerwebsites/skillsDM/tree/main/worldview-eval",
+      "keywords": [
+        "evals",
+        "models",
+        "skills"
+      ],
+      "category": "development",
       "defaultEnabled": false
     }
   ]

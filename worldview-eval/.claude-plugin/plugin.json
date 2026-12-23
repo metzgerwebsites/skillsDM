@@ -1,0 +1,10 @@
+{
+  "name": "worldview-eval",
+  "version": "0.1.0",
+  "description": "Run a logged, reproducible Attention Heads Observatory evaluation against a frontier model.",
+  "author": {
+    "name": "Dan McAteer"
+  },
+  "license": "MIT",
+  "defaultEnabled": false
+}
